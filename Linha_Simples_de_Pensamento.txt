@@ -1,0 +1,11 @@
+1- O programa deve criar uma pasta para que o usuário coloque seus papeis de parede.
+
+2- O programa precisa entrar nessa pasta.
+
+3- O programa deve selecionar uma imagem de aleatória.
+
+4- O programa precisa contar um tempo específico.
+
+5- Após terminar a contagem, o programa deve selecionar outra imagem aleatória.
+
+
