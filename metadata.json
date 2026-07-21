@@ -1,0 +1,8 @@
+{
+  "name": "Wallpaper changer",
+  "description": "Change the wallpaper",
+  "uuid": "trust.disown122@passinbox.com",
+  "shell-version": [
+    "48"
+  ]
+}
